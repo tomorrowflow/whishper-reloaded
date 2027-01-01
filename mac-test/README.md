@@ -16,8 +16,8 @@ It takes recordings from a Whishper Reloaded server and compares the results wit
 ## How to run it
 
 ```bash
-git clone -b feature/diarization-reader-speakers https://github.com/tomorrowflow/whishper-reloaded.git
-cd whishper-reloaded/mac-test
+git clone https://github.com/tomorrowflow/quiet-guest.git
+cd quiet-guest/mac-test
 ./setup.sh
 ./run.sh http://<whishper-server>:8081 <transcription id>
 ```

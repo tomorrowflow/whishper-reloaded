@@ -1,3 +1,12 @@
+> [!CAUTION]
+> ## This repository has reached its end of life
+>
+> **Quiet Guest has moved to [tomorrowflow/quiet-guest](https://github.com/tomorrowflow/quiet-guest).** New versions, fixes and downloads only appear there. Nothing more will be changed here.
+>
+> - **Already installed?** Run `~/quiet-guest/quiet-guest` once. It updates from the new repository from then on, and keeps your recordings and settings.
+> - **New here?** Follow the [installation](https://github.com/tomorrowflow/quiet-guest#installation) in the new repository.
+> - **Looking for Whishper Reloaded?** This was only a fork. The project itself is at [DevDema/whishper-reloaded](https://github.com/DevDema/whishper-reloaded).
+
 <p align="center"><img src="frontend/static/favicon.svg" alt="" width="96"></p>
 <h1 align="center">Quiet Guest</h1>
 <p align="center">Records your meetings, writes down who said what, and keeps it all on your own computer.</p>
@@ -56,12 +65,12 @@ The web pages are available in English, French, Italian, Portuguese and Spanish,
 **1. The server.** It runs on Linux, best with an NVIDIA graphics card, or on a Mac. You need [Docker](https://docs.docker.com/get-started/get-docker/). This asks a few questions and then installs everything:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/tomorrowflow/whishper-reloaded/main/install/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/tomorrowflow/quiet-guest/main/install/install.sh | bash
 ```
 
 Quiet Guest is then at `http://localhost:3000`. [More about the installation](install/README.md): what you need, updating, and removing it.
 
-**2. The Mac app**, if you like: [download Quiet Guest for the Mac](https://github.com/tomorrowflow/whishper-reloaded/releases/latest/download/Quiet-Guest.dmg), open the file and drag the app to Applications. It needs macOS 14 or newer. It connects to a server on the same Mac or on another computer, and can start the installation above. [More about the app](macos/README.md)
+**2. The Mac app**, if you like: [download Quiet Guest for the Mac](https://github.com/tomorrowflow/quiet-guest/releases/latest/download/Quiet-Guest.dmg), open the file and drag the app to Applications. It needs macOS 14 or newer. It connects to a server on the same Mac or on another computer, and can start the installation above. [More about the app](macos/README.md)
 
 - **There are no user accounts.** Everybody who can open the page sees all recordings and can change the settings, so do not make it reachable from the internet.
 - **On a Mac**, Docker cannot use the graphics chip, so the server transcribes on the processor.

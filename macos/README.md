@@ -1,3 +1,6 @@
+> [!CAUTION]
+> **This repository has reached its end of life.** Quiet Guest continues at [tomorrowflow/quiet-guest](https://github.com/tomorrowflow/quiet-guest/tree/main/macos).
+
 # Quiet Guest for the Mac
 
 A menu bar app for [Quiet Guest](../README.md). It shows what is being recorded, sends
@@ -6,7 +9,7 @@ the browser. It needs macOS 14 and a running Quiet Guest server.
 
 ## Install
 
-[Download the app](https://github.com/tomorrowflow/whishper-reloaded/releases/latest/download/Quiet-Guest.dmg), open the file and drag Quiet Guest to Applications.
+[Download the app](https://github.com/tomorrowflow/quiet-guest/releases/latest/download/Quiet-Guest.dmg), open the file and drag Quiet Guest to Applications.
 
 ## Build
 

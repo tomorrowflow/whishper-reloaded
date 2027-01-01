@@ -16,7 +16,7 @@
 set -euo pipefail
 
 HOME_DIR=${QUIET_GUEST_HOME:-$HOME/quiet-guest}
-REPOSITORY=${QUIET_GUEST_REPOSITORY:-tomorrowflow/whishper-reloaded}
+REPOSITORY=${QUIET_GUEST_REPOSITORY:-tomorrowflow/quiet-guest}
 VERSION=${QUIET_GUEST_VERSION:-main}
 ENV_FILE=$HOME_DIR/.env
 
@@ -412,7 +412,9 @@ main() {
 	find_source
 	if [ "$command" = install ] || [ "$command" = update ]; then
 		# What was downloaded is replaced by the newest; a folder from git stays as it is.
-		if [ -z "$HERE" ] || { [ "$HERE" = "$HOME_DIR/source/install" ] && [ -z "${QUIET_GUEST_FRESH:-}" ]; }; then
+		# Quiet Guest has moved: even what was just downloaded from here is replaced by the
+		# new repository, whose installer then does not download again.
+		if [ -z "$HERE" ] || [ "$HERE" = "$HOME_DIR/source/install" ]; then
 			download
 			QUIET_GUEST_FRESH=1 QUIET_GUEST_HOME=$HOME_DIR exec bash "$HERE/install.sh" install
 		fi
